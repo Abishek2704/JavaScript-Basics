@@ -1,24 +1,19 @@
-let nav = document.querySelector('.col') 
+let nav = document.querySelector('#col') 
 let back = document.getElementById('container') 
-let btn = document.getElementById('#btn') 
-btn.addEventListener('click',change_bg)
-let arr = [0,1,2,3,4,5,6,7,8,9,'A','B','C','D','E','F']
+let btn = document.getElementById('btn') 
+btn.addEventListener('click',change_bg) 
 
 change_bg()
 
 function change_bg(){
-    let col = "#"
-    for (let i=1;i<=6;i++)
-    {
-        let val = random_val()
-        col += val 
-    }
-    console.log(col)
-    back.style.ba
+    let col = '';
+    let first = Math.floor(Math.random()*255);
+    let second = Math.floor(Math.random()*255);
+    let third = Math.floor(Math.random()*255);
+    back.style.backgroundColor = `rgb(${first},${second},${third})`; 
+    nav.innerHTML = `rgb(${first},${second},${third})`; 
+    console.log(`rgb(${first},${second},${third})`);
 }
 
 
-function random_val(){
-    let val = Math.floor(Math.random()*16)
-    return arr[val]
-}
+

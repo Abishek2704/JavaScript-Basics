@@ -11,6 +11,11 @@
     height: 50px;
 }
 
+#container{
+    width: 100%;
+    min-height: 100vh;
+}
+
 ul{
     display: flex;
     justify-content: space-between;
